@@ -1,0 +1,536 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap');
+
+:root {
+--color-primario: #011F5F;
+--color-secundario: #F28C28;
+--color-tipografia-claro: #EBE7E3;
+--color-tipografia-oscuro: #1D1E22;
+--color-fondo-primario: #F5F5F3;
+--color-fondo-secundario: #EDEDED;
+--color-detalle-primario: #204492;
+--color-detalle-secundario: #C3D6FF;
+--color-detalle-terciario: #E9F0FE;
+--tipografia-fuente-principal: 'Anton', sans-serif;
+--tipografia-fuente-secundaria: 'Google Sans Flex', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section {
+    padding: 150px 0px 100px 0px;
+}
+
+#hero {
+    display: flex;
+    align-items: center;
+    background: 
+    linear-gradient(
+    rgba(0, 0, 0, 0.5), 
+    rgba(0, 0, 0, 0.35)),
+    url("../../../public/src/assets/imgs/img-casa-lujosa.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.tag-hero {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--color-secundario);
+    font-family: var(--tipografia-fuente-secundaria);
+}
+
+.tag-hero-2 {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--color-tipografia-claro);
+    font-family: var(--tipografia-fuente-secundaria);
+}
+
+.hero-text h1 {
+    color: var(--color-tipografia-claro);
+    font-family: var(--tipografia-fuente-principal);
+    font-size: 5.3rem;
+    text-transform: uppercase;
+}
+
+.hero-cta {
+    display: flex;
+    gap: 20px;
+    padding-top: 50px;
+}
+
+.hero-cta a {
+    color: var(--color-tipografia-claro);
+    font-family: var(--tipografia-fuente-secundaria);
+    padding: 15px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.cta-proyecto {
+    background-color: var(--color-secundario);
+    border: 2px solid var(--color-secundario);
+}
+
+.cta-galeria {
+    background-color: transparent;
+    border: 2px solid var(--color-tipografia-claro);
+}
+
+.cta-galeria:hover {
+    background-color: var(--color-tipografia-claro);
+    color: var(--color-tipografia-oscuro);
+}
+
+#sobre-nosotros-inicio {
+    background-color: var(--color-fondo-primario);
+}
+
+.sobre-nosotros-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.sobre-nosotros-texto h2 {
+    text-transform: uppercase;
+    font-family: var(--tipografia-fuente-principal);
+    font-size: 3.4rem;
+    color: var(--color-primario);
+}
+
+.sobre-nosotros-texto p {
+    font-family: var(--tipografia-fuente-secundaria);
+    color: var(--color-tipografia-oscuro);
+    font-weight: 400;
+    font-size: 1.25rem;
+    display: list-item;
+}
+
+.parrafo-nosotros {
+    padding-left: 20px;
+}
+
+.btn-nosotros a {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--color-primario);
+    color: var(--color-detalle-terciario);
+    font-family: var(--tipografia-fuente-secundaria);
+    font-size: 1rem;
+    padding: 15px 25px;
+    text-decoration: none;
+    width: fit-content;
+    border-radius: 5px;
+}
+
+.sobre-nosotros-imagen-responsive {
+    display: none;
+}
+
+.sobre-nosotros-imagen img {
+    height: 640px;
+    width: 650px;
+    object-fit: cover;
+    object-position: top;
+}
+
+#servicios-inicio {
+    background-color: var(--color-fondo-secundario);
+}
+
+.servicios-bg {
+    background-image: url(../../../public/src/assets/imgs/img-obreros.jpg);
+    background-repeat: no-repeat;
+    background-position-x: -1000px;
+    background-size: cover;
+    height: 890px;
+}
+
+.img-servicios-responsive {
+    display: none;
+}
+
+.box-servicios {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 30px;
+}
+
+.box-servicios h2 {
+    font-family: var(--tipografia-fuente-principal);
+    font-size: 3.4rem;
+    text-transform: uppercase;
+    color: var(--color-primario);
+    text-align: end;
+}
+
+.card-detalle-bg {
+    background-color: var(--color-primario);
+    padding: 15px 30px 10px 30px;
+    margin: 15px 0;
+    border: solid 1px var(--color-detalle-primario);
+    height: stretch;
+}
+
+.card-detalle h3 {
+    font-family: var(--tipografia-fuente-principal);
+    color: var(--color-tipografia-claro);
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+.card-detalle p {
+    font-family: var(--tipografia-fuente-secundaria);
+    color: var(--color-detalle-secundario);
+    font-size: 0.875rem;
+    font-weight: 300;
+}
+
+.card-icono {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.icono {
+    background-color: var(--color-detalle-primario);
+    padding: 5px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.icono i {
+    color: var(--color-secundario);
+    font-size: 1.5rem;
+}
+
+.card-icono h3 {
+    color: var(--color-secundario) !important;
+}
+
+.card-servicios {
+    margin-left: -150px;
+}
+
+.btn-servicios a {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--color-secundario);
+    color: var(--color-detalle-terciario);
+    font-family: var(--tipografia-fuente-secundaria);
+    font-size: 1rem;
+    padding: 15px 25px;
+    text-decoration: none;
+    width: fit-content;
+    border-radius: 5px;
+    text-transform: uppercase;
+}
+
+#proyectos-destacados {
+    background-color: var(--color-fondo-primario);
+}
+
+.carrusel {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin: 3em auto 1.5em auto;
+    display: flex;
+    gap: 2em;
+    scroll-behavior: smooth;
+    anchor-name: --carrusel;
+}
+
+.carrusel::-webkit-scrollbar {
+    display: none;
+}
+
+.carrusel::scroll-button(right), .carrusel::scroll-button(left) {
+    content: '>';
+    border: none;
+    background-color: var(--color-primario);
+    color: var(--color-tipografia-claro);
+    font-family: var(--tipografia-fuente-secundaria);
+    font-size: 2rem;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    padding-bottom: 0.1em;
+    cursor: pointer;
+    position: fixed;
+    position-anchor: --carrusel;
+    position-area: right center;
+    translate: -30%;
+    margin-bottom: 100px;
+}
+
+.carrusel::scroll-button(left) {
+    content: '<';
+    position-area: left center;
+    translate: 30%;
+}
+
+.carrusel::scroll-button(right):disabled, .carrusel::scroll-button(left):disabled {
+    opacity: 0.8;
+    cursor: auto;
+}
+
+.contenido-carrusel {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    scroll-snap-align: start;
+    flex: 0 0 20em;
+    align-content: center;
+}
+
+.card-carrusel {
+    max-width: 600px;
+    max-height: 360px;
+}
+
+.proyectos-destacados-contenido h2 {
+    font-family: var(--tipografia-fuente-principal);
+    color: var(--color-primario);
+    text-transform: uppercase;
+    font-size: 3.4rem;
+}
+
+.contenido-carrusel h3 {
+    font-family: var(--tipografia-fuente-principal);
+    color: var(--color-tipografia-oscuro);
+    font-size: 1.325rem;
+}
+
+.contenido-carrusel p {
+    font-family: var(--tipografia-fuente-secundaria);
+    color: var(--color-tipografia-oscuro);
+    font-size: 1rem;
+}
+
+.btn-proyectos a {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--color-primario);
+    color: var(--color-detalle-terciario);
+    font-family: var(--tipografia-fuente-secundaria);
+    font-size: 1rem;
+    padding: 15px 25px;
+    text-decoration: none;
+    width: fit-content;
+    border-radius: 5px;
+    text-transform: uppercase;
+}
+
+#testimonios-inicio {
+    background: url(../../../public/src/assets/imgs/img-casa-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.testimonios {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin: 3em auto 1.5em auto;
+    display: flex;
+    gap: 1em;
+    scroll-behavior: smooth;
+    anchor-name: --testimonios;
+    scroll-marker-group: after;
+}
+
+.testimonios::scroll-marker-group {
+    display: flex;
+    justify-content: center;
+    gap: 0.5em;
+}
+
+.testimonios-carrusel {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    scroll-snap-align: start;
+    flex: 0 0 20em;
+    align-content: center;
+    background-color: #1D1E22;
+}
+
+.testimonios-carrusel::scroll-marker {
+    content: '';
+    height: 0.75em;
+    width: 0.75em;
+    background-color: var(--color-tipografia-claro);
+    border-radius: 50%;
+}
+
+.testimonios-carrusel::scroll-marker:target-current {
+    background-color: var(--color-secundario);
+}
+
+.card-testimonios {
+    width: 463px;
+    height: 233px;
+    padding: 30px;
+}
+
+.testimonios::-webkit-scrollbar {
+    display: none;
+}
+
+.testimonios-contenido h2 {
+    text-align: end;
+    font-family: var(--tipografia-fuente-principal);
+    color: var(--color-tipografia-claro);
+    text-transform: uppercase;
+    font-size: 3.4rem;
+}
+
+
+.card-testimonios{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-testimonios .icono-stars {
+    display: flex;
+    gap: 5px;
+}
+
+.card-testimonios .icono-stars i {
+    color: var(--color-secundario);
+}
+
+.card-testimonios h4 {
+    font-family: var(--tipografia-fuente-principal);
+    font-size: 1rem;
+    letter-spacing: 1px;
+    font-weight: 300;
+}
+
+.card-testimonios span {
+    font-family: var(--tipografia-fuente-secundaria);
+    font-size: 0.75rem;
+    color: var(--color-tipografia-claro);
+    font-weight: 200;
+}
+
+#formulario-inicio {
+    background-color: var(--color-fondo-secundario);
+}
+
+
+@media (max-width: 991px) {
+    
+    .hero-text h1 {
+        font-size: 4rem;
+    }
+    
+    .btn-nosotros a {
+        width: initial;
+    }
+    
+    .sobre-nosotros-imagen-responsive {
+        display: block;
+    }
+    
+    .sobre-nosotros-imagen-responsive .img-fluid {
+        max-height: 500px;
+        width: stretch;
+        object-fit: cover;
+        object-position: top;
+    }
+    
+    .sobre-nosotros-imagen {
+        display: none;
+    }
+    
+    .servicios-bg {
+        background-image: none;
+        height: auto;
+    }
+    
+    .card-servicios {
+        margin: initial;
+    }
+    
+    .btn-servicios {
+        width: 100%;
+        padding: 0 10px;
+    }
+    
+    .btn-servicios a {
+        width: 100%;
+    }
+    
+    .img-servicios-responsive {
+        display: flex;
+    }
+    
+    .btn-proyectos a {
+        width: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-cta {
+        flex-direction: column;
+    }
+
+    .carrusel {
+        scroll-snap-type: x mandatory;
+    }
+
+    .carrusel::scroll-button(right), .carrusel::scroll-button(left) {
+        display: none;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-text p {
+        font-size: 0.875rem;
+    }
+
+    .hero-cta a {
+        font-size: 0.875rem;
+    }
+
+    .card-carrusel {
+        max-width: 100%;
+    }
+
+    .contenido-carrusel {
+        flex: 0 0 100%;
+    }
+}

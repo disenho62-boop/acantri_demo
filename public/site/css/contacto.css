@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap');
+
+:root {
+--color-primario: #011F5F;
+--color-secundario: #F28C28;
+--color-tipografia-claro: #EBE7E3;
+--color-tipografia-oscuro: #1D1E22;
+--color-fondo-primario: #F5F5F3;
+--color-fondo-secundario: #EDEDED;
+--color-detalle-primario: #204492;
+--color-detalle-secundario: #C3D6FF;
+--color-detalle-terciario: #E9F0FE;
+--tipografia-fuente-principal: 'Anton', sans-serif;
+--tipografia-fuente-secundaria: 'Google Sans Flex', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section {
+    padding: 150px 0px 100px 0px;
+}
+
+#hero-contenido {
+    background: 
+    linear-gradient(
+    rgba(0, 0, 0, 0.4),
+    rgba(0, 0, 0, 0.5)),
+    url(../../../public/src/assets/imgs/img-casa-lujosa.jpg);
+    height: 625px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+#seccion-contacto {
+    background-color: var(--color-fondo-primario);
+}
+
+.contenido-texto-contacto {
+    padding-bottom: 40px;
+}
+
+.informacion-contacto {
+    background-color: var(--color-fondo-secundario);
+    padding: 50px 0;
+}
+
+.textos-contacto h2 {
+    font-family: var(--tipografia-fuente-principal);
+    font-size: 3.4rem;
+    text-transform: uppercase;
+    color: var(--color-primario);
+}
+
+.textos-contacto p {
+    font-family: var(--tipografia-fuente-secundaria);
+    color: var(--color-tipografia-oscuro);
+    font-weight: 400;
+    font-size: 1.25rem;
+}
+
+.contenedor-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-contacto-detalle {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.icono-contacto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    background-color: var(--color-primario);
+}
+
+.card-contacto-detalle .icono-contacto i {
+    font-size: 20px;
+    color: var(--color-detalle-secundario);
+}
+
+.textos-contacto-detalle h5 {
+    font-family: var(--tipografia-fuente-secundaria);
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--color-tipografia-oscuro);
+}
+
+.textos-contacto-detalle p {
+    font-family: var(--tipografia-fuente-secundaria);
+    font-size: 1rem;
+    color: var(--color-tipografia-oscuro);
+    font-weight: 400;
+    margin-bottom: 0 !important;
+}
+
+.formulario-contacto {
+    padding-top: 50px;
+}
+
+.form-cotizacion p {
+    font-family: var(--tipografia-fuente-secundaria);
+    color: var(--color-tipografia-oscuro);
+    font-weight: 400;
+    font-size: 1.25rem;
+    margin-bottom: 0 !important;
+}
+
+@media (max-width: 575px) {
+    .card-informacion-contacto {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+}
